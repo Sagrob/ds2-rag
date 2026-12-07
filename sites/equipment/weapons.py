@@ -1,4 +1,5 @@
 WEAPONS_SITES = [
+    {"url": "https://darksouls2.wiki.fextralife.com/Weapons", "label": "Weapons", "category": "Weapons", "subcategory": ""},
     {"url": "https://darksouls2.wiki.fextralife.com/Daggers", "label": "Daggers", "category": "Weapons", "subcategory": "Daggers"},
     {"url": "https://darksouls2.wiki.fextralife.com/Straight_Swords", "label": "Straight Swords", "category": "Weapons", "subcategory": "Straight Swords"},
     {"url": "https://darksouls2.wiki.fextralife.com/Greatswords", "label": "Greatswords", "category": "Weapons", "subcategory": "Greatswords"},

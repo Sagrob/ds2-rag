@@ -1,4 +1,4 @@
-from weapons import WEAPONS_SITES
+from sites.equipment.weapons import WEAPONS_SITES
 
 SITES_BY_CATEGORY = {
     "Weapons": WEAPONS_SITES,
